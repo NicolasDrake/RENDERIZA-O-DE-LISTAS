@@ -1,0 +1,48 @@
+
+.lista-container {
+  width: 700px;
+  margin: 20px auto;
+  margin-top: 50px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.lista-container h3 {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #6200ff;
+}
+.lista-container p {
+  color: #ff0000;
+}
+
+.lista-itens {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-itens li {
+  background: #ffffff;
+  text-align: center;
+  padding: 10px 21px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  border: 1px solid #6200ff;
+  transition: background 0.25s, transform 0.2s;
+}
+
+.lista-itens li:hover {
+  background: #fff700;
+  transform: translateX(5px);
+}
+
+.lista-vazia {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
